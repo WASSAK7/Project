@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Campaign Manager</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+        }
+
+        header {
+            background: #172438;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #55c2ff;
+            font-size: 25px;
+        }
+
+        .container {
+            padding: 25px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .welcome {
+            margin-bottom: 25px;
+        }
+
+        .welcome h2 {
+            margin-bottom: 10px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: #1d2d44;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #55c2ff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .section {
+            background: #1d2d44;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 12px;
+        }
+
+        button {
+            background: #168bd2;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Media Campaign Manager</h1>
+    <p>Campaign Management & Digital Analytics</p>
+</header>
+
+<div class="container">
+
+    <div class="welcome">
+        <h2>Welcome to Dashboard</h2>
+        <p>Manage and analyze your media campaigns.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Campaigns</h3>
+            <p>12</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Reach</h3>
+            <p>25K</p>
+        </div>
+
+        <div class="card">
+            <h3>Engagement</h3>
+            <p>8.5K</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>Campaign Management</h2>
+        <p>Manage your digital media campaigns here.</p>
+        <button onclick="alert('Welcome to Campaign Manager!')">
+            View Campaigns
+        </button>
+    </div>
+
+</div>
+
+</body>
+</html>
